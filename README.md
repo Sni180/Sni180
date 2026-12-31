@@ -34,5 +34,5 @@ Building practical web, mobile, and data-driven solutions while growing into **S
 
 ### 📫 Connect With Me
 - **Email:** nikiwep67@gmail.com
-- **LinkedIn:** [linkedin.com/in/sinikiwe-phiri-483839319](https://www.linkedin.com/in/sinikiwe-phiri-483839319)
+- **LinkedIn:** https://www.linkedin.com/in/sinikiwe-p-483839319?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - **GitHub:** [github.com/Sni180](https://github.com/Sni180)
